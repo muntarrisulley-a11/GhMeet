@@ -1,2 +1,18 @@
 # GhMeet
 GhanaConnect - Phone OTP dating app for Ghanaians
+{
+  "name": "ghana-connect",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build", 
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "^18",
+    "react-dom": "^18",
+    "@supabase/supabase-js": "^2.39.0"
+  }
+}
